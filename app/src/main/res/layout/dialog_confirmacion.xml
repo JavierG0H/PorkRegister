@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:layout_width="match_parent" android:layout_height="wrap_content"
+              android:orientation="vertical" android:background="@drawable/bg_dialogo_redondeado" android:padding="24dp">
+
+    <TextView android:id="@+id/tvTituloConfirmacion"
+              android:layout_width="match_parent" android:layout_height="wrap_content"
+              android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+    <TextView android:id="@+id/tvMensajeConfirmacion"
+              android:layout_width="match_parent" android:layout_height="wrap_content"
+              android:textColor="#94A3B8" android:textSize="16sp" android:layout_marginBottom="24dp" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="end">
+        <Button android:id="@+id/btnCancelarConfirmacion" style="?android:attr/borderlessButtonStyle"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CANCELAR" android:textColor="#F1F5F9" />
+        <Button android:id="@+id/btnAccionConfirmacion"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CONFIRMAR" android:textColor="#FFFFFF" android:backgroundTint="#EF4444" />
+    </LinearLayout>
+</LinearLayout>

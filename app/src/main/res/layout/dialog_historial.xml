@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:layout_width="match_parent" android:layout_height="wrap_content"
+              android:orientation="vertical" android:background="@drawable/bg_dialogo_redondeado" android:padding="24dp">
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+              android:text="Historial del día actual" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" android:layout_marginBottom="16dp" />
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="300dp" android:layout_marginBottom="16dp">
+        <LinearLayout android:id="@+id/llContenedorHistorial"
+                      android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    </ScrollView>
+
+    <Button android:id="@+id/btnCerrarHistorial" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CERRAR" android:textColor="#F1F5F9" android:layout_gravity="end" />
+</LinearLayout>

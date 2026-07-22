@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:layout_width="match_parent"
+              android:layout_height="match_parent"
+              android:gravity="center"
+              android:background="@android:color/transparent"> <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_dialogo_redondeado"
+        android:padding="24dp"
+        android:layout_margin="24dp"
+        android:elevation="8dp">
+
+    <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Agregar Carrera Rápida"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"/>
+
+    <EditText
+            android:id="@+id/etMontoRapido"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="S/ 0.00"
+            android:textColorHint="#94A3B8"
+            android:textColor="#FFFFFF"
+            android:inputType="numberDecimal"
+            android:imeOptions="actionDone"
+            android:lines="1"
+            android:maxLines="1"
+            android:backgroundTint="#38BDF8"
+            android:textSize="32sp"
+            android:gravity="center"
+            android:layout_marginBottom="32dp"
+            android:focusedByDefault="true"/>
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end">
+
+        <Button
+                android:id="@+id/btnCancelarRapido"
+                style="?android:attr/borderlessButtonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CANCELAR"
+                android:textColor="#94A3B8"
+                android:layout_marginEnd="8dp"/>
+
+        <Button
+                android:id="@+id/btnGuardarRapido"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="GUARDAR"
+                android:maxLines="1"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:backgroundTint="#38BDF8"
+                android:textColor="#0F172A"
+                android:textStyle="bold"/>
+    </LinearLayout>
+</LinearLayout>
+</LinearLayout>
